@@ -1,4 +1,4 @@
-package com.example.bluetoothmessenger.ui.theme
+package com.app.chatapp.core.designsystem
 
 import androidx.compose.ui.graphics.Color
 
